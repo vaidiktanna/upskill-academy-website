@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upskill Academy | Career & Communication Development — Rajkot</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Typographic Brand Name (No fabricated logo) -->
+        <a href="#home" class="text-xl font-extrabold tracking-tight text-slate-900">
+          UPSKILL <span class="text-indigo-600">ACADEMY</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+          <a href="#about" class="hover:text-indigo-600 transition">About Us</a>
+          <a href="#programs" class="hover:text-indigo-600 transition">Programs</a>
+          <a href="#testimonials" class="hover:text-indigo-600 transition">Success Stories</a>
+          <a href="#faq" class="hover:text-indigo-600 transition">FAQ</a>
+          <a href="#contact" class="px-4 py-2 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition">
+            Book Free Session
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium">
+      <a href="#about" class="block py-2 text-slate-700 hover:text-indigo-600">About Us</a>
+      <a href="#programs" class="block py-2 text-slate-700 hover:text-indigo-600">Programs</a>
+      <a href="#testimonials" class="block py-2 text-slate-700 hover:text-indigo-600">Success Stories</a>
+      <a href="#faq" class="block py-2 text-slate-700 hover:text-indigo-600">FAQ</a>
+      <a href="#contact" class="block py-2 px-4 text-center rounded-lg bg-indigo-600 text-white">Book Free Session</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="max-w-3xl">
+        <span class="inline-block px-3 py-1 mb-5 text-xs font-semibold uppercase tracking-wider bg-indigo-500/20 text-indigo-300 rounded-full border border-indigo-400/30">
+          Nana Mava Road, Rajkot
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          Speak with Confidence. Lead with Clarity. Accelerate Your Career.
+        </h1>
+        <p class="mt-6 text-lg text-slate-300 leading-relaxed">
+          Upskill Academy equips students, graduates, and working professionals in Rajkot with practical communication, leadership, and career-readiness training designed for real-world growth.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a href="#programs" class="px-6 py-3.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-center transition">
+            Explore Programs
+          </a>
+          <a href="#contact" class="px-6 py-3.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-center border border-white/20 transition">
+            Request Callback
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Highlights -->
+      <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t border-white/10">
+        <div>
+          <p class="text-3xl font-bold text-white">15:1</p>
+          <p class="text-sm text-slate-400 mt-1">Small Batch Size</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold text-white">100%</p>
+          <p class="text-sm text-slate-400 mt-1">Practical Workshops</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold text-white">6+</p>
+          <p class="text-sm text-slate-400 mt-1">Career-Focused Tracks</p>
+        </div>
+        <div>
+          <p class="text-3xl font-bold text-white">1-on-1</p>
+          <p class="text-sm text-slate-400 mt-1">Mentor Feedback</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wider text-indigo-600">About Upskill Academy</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Bridging the Gap Between Degrees and Career Success</h2>
+          <p class="mt-4 text-slate-600 leading-relaxed">
+            Located on Nana Mava Road, Rajkot, Upskill Academy was founded with a clear mission: to help ambitious learners move beyond textbook knowledge and master the human skills employers value most.
+          </p>
+          <p class="mt-4 text-slate-600 leading-relaxed">
+            Instead of passive lectures, every session focuses on live speaking drills, group discussions, mock interviews, and leadership simulations so learners build lasting confidence.
+          </p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+            <h3 class="font-bold text-slate-900">Interactive Practice</h3>
+            <p class="mt-2 text-sm text-slate-600">80% hands-on speaking, role-plays, and real-time coaching in every class.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+            <h3 class="font-bold text-slate-900">Personalized Roadmap</h3>
+            <p class="mt-2 text-sm text-slate-600">Initial skill assessment to tailor training to your career goals.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+            <h3 class="font-bold text-slate-900">Flexible Batches</h3>
+            <p class="mt-2 text-sm text-slate-600">Weekday and weekend schedules for college students and professionals.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+            <h3 class="font-bold text-slate-900">Career Support</h3>
+            <p class="mt-2 text-sm text-slate-600">Resume reviews, LinkedIn optimization, and mock HR interviews.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs / Services Section -->
+  <section id="programs" class="py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-sm font-semibold uppercase tracking-wider text-indigo-600">Our Programs</p>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900">Training Built for Real-World Impact</h2>
+        <p class="mt-3 text-slate-600">Filter by focus area to find the right program for your goals.</p>
+      </div>
+
+      <!-- Interactive Filter Buttons -->
+      <div class="mt-8 flex flex-wrap justify-center gap-3" id="filter-buttons">
+        <button data-filter="all" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-indigo-600 text-white transition">All Programs</button>
+        <button data-filter="communication" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-300 hover:border-indigo-500 transition">Communication</button>
+        <button data-filter="leadership" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-300 hover:border-indigo-500 transition">Leadership</button>
+        <button data-filter="career" class="filter-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-700 border border-slate-300 hover:border-indigo-500 transition">Career Readiness</button>
+      </div>
+
+      <!-- Program Cards -->
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="program-grid">
+        <div class="program-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between" data-category="communication">
+          <div>
+            <span class="text-xs font-semibold uppercase text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded">Communication</span>
+            <h3 class="mt-3 text-xl font-bold text-slate-900">Communication Skills Mastery</h3>
+            <p class="mt-2 text-sm text-slate-600">Build fluency, active listening, clear articulation, and workplace English for everyday and professional conversations.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-sm">
+            <span class="text-slate-500 font-medium">Duration: 6 Weeks</span>
+            <a href="#contact" class="text-indigo-600 font-semibold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="program-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between" data-category="leadership">
+          <div>
+            <span class="text-xs font-semibold uppercase text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded">Leadership</span>
+            <h3 class="mt-3 text-xl font-bold text-slate-900">Leadership & Team Management</h3>
+            <p class="mt-2 text-sm text-slate-600">Learn decision-making, conflict resolution, delegation, and emotional intelligence to lead teams effectively.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-sm">
+            <span class="text-slate-500 font-medium">Duration: 8 Weeks</span>
+            <a href="#contact" class="text-indigo-600 font-semibold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="program-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between" data-category="communication">
+          <div>
+            <span class="text-xs font-semibold uppercase text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded">Communication</span>
+            <h3 class="mt-3 text-xl font-bold text-slate-900">Public Speaking & Presentation</h3>
+            <p class="mt-2 text-sm text-slate-600">Overcome stage fear, structure compelling talks, and master body language and vocal delivery.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-sm">
+            <span class="text-slate-500 font-medium">Duration: 4 Weeks</span>
+            <a href="#contact" class="text-indigo-600 font-semibold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="program-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between" data-category="career">
+          <div>
+            <span class="text-xs font-semibold uppercase text-amber-700 bg-amber-50 px-2.5 py-1 rounded">Career Readiness</span>
+            <h3 class="mt-3 text-xl font-bold text-slate-900">Interview & Resume Bootcamp</h3>
+            <p class="mt-2 text-sm text-slate-600">Craft ATS-friendly resumes, ace group discussions, and practice HR & technical interviews with expert feedback.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-sm">
+            <span class="text-slate-500 font-medium">Duration: 3 Weeks</span>
+            <a href="#contact" class="text-indigo-600 font-semibold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="program-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between" data-category="career">
+          <div>
+            <span class="text-xs font-semibold uppercase text-amber-700 bg-amber-50 px-2.5 py-1 rounded">Career Readiness</span>
+            <h3 class="mt-3 text-xl font-bold text-slate-900">Corporate Etiquette & Personal Branding</h3>
+            <p class="mt-2 text-sm text-slate-600">Develop professional email writing, meeting etiquette, networking habits, and a standout LinkedIn profile.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-sm">
+            <span class="text-slate-500 font-medium">Duration: 4 Weeks</span>
+            <a href="#contact" class="text-indigo-600 font-semibold hover:underline">Enquire →</a>
+          </div>
+        </div>
+
+        <div class="program-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex flex-col justify-between" data-category="leadership">
+          <div>
+            <span class="text-xs font-semibold uppercase text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded">Leadership</span>
+            <h3 class="mt-3 text-xl font-bold text-slate-900">Personality & Confidence Lab</h3>
+            <p class="mt-2 text-sm text-slate-600">Build executive presence, assertive communication, and self-management habits for rapid career growth.</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-sm">
+            <span class="text-slate-500 font-medium">Duration: 6 Weeks</span>
+            <a href="#contact" class="text-indigo-600 font-semibold hover:underline">Enquire →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-sm font-semibold uppercase tracking-wider text-indigo-600">Success Stories</p>
+        <h2 class="mt-2 text-3xl font-bold text-slate-900">What Our Learners Say</h2>
+      </div>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+          <p class="text-slate-600 text-sm leading-relaxed">“I used to freeze during college presentations and job interviews. After 6 weeks of practical drills at Upskill Academy, I cleared my campus placement with confidence.”</p>
+          <p class="mt-4 font-bold text-slate-900 text-sm">Aarav Patel</p>
+          <p class="text-xs text-slate-500">B.Tech Graduate, Rajkot</p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+          <p class="text-slate-600 text-sm leading-relaxed">“The Leadership & Team Management track helped me transition from an individual contributor to managing a team of eight. Practical, direct, and immediately useful.”</p>
+          <p class="mt-4 font-bold text-slate-900 text-sm">Priya Mehta</p>
+          <p class="text-xs text-slate-500">Operations Lead, Rajkot</p>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-50 border border-slate-200">
+          <p class="text-slate-600 text-sm leading-relaxed">“Small batch sizes meant I got speaking time and honest feedback in every single class. Best career investment I made this year.”</p>
+          <p class="mt-4 font-bold text-slate-900 text-sm">Rohan Jadeja</p>
+          <p class="text-xs text-slate-500">MBA Student, Rajkot</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section id="faq" class="py-20 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-slate-900 text-center">Frequently Asked Questions</h2>
+      <div class="mt-10 space-y-4">
+        <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-slate-900 flex justify-between items-center">
+            <span>Who can join Upskill Academy?</span>
+            <span class="faq-icon text-indigo-600 text-xl">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-4 text-sm text-slate-600">
+            College students, fresh graduates, job seekers, entrepreneurs, and working professionals looking to sharpen their communication, leadership, and career skills.
+          </div>
+        </div>
+        <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-slate-900 flex justify-between items-center">
+            <span>Are weekend batches available for working professionals?</span>
+            <span class="faq-icon text-indigo-600 text-xl">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-4 text-sm text-slate-600">
+            Yes, we offer morning, evening, and dedicated Saturday–Sunday batches at our Nana Mava Road center.
+          </div>
+        </div>
+        <div class="faq-item bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <button class="faq-btn w-full px-6 py-4 text-left font-semibold text-slate-900 flex justify-between items-center">
+            <span>Do I get a free trial or counseling session before enrolling?</span>
+            <span class="faq-icon text-indigo-600 text-xl">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-4 text-sm text-slate-600">
+            Yes! Submit the inquiry form below to schedule a free 1-on-1 career and communication assessment with our mentor team.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Inquiry Section -->
+  <section id="contact" class="py-20 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wider text-indigo-600">Get In Touch</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Book Your Free Counseling Session</h2>
+          <p class="mt-4 text-slate-600">
+            Visit our center on Nana Mava Road or leave your details and our team will call you back with batch timings and fee details.
+          </p>
+
+          <div class="mt-8 space-y-4 text-sm text-slate-700">
+            <p><strong class="text-slate-900">Address:</strong> Upskill Academy, Nana Mava Road, Rajkot, Gujarat – 360005</p>
+            <p><strong class="text-slate-900">Phone / WhatsApp:</strong> +91 98XXX XXXXX (Placeholder)</p>
+            <p><strong class="text-slate-900">Email:</strong> info@upskillacademyrajkot.example (Placeholder)</p>
+            <p><strong class="text-slate-900">Hours:</strong> Mon – Sat: 9:00 AM – 7:30 PM | Sun: 10:00 AM – 2:00 PM</p>
+          </div>
+        </div>
+
+        <form id="inquiry-form" class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200 space-y-4">
+          <div>
+            <label for="name" class="block text-sm font-medium text-slate-700">Full Name</label>
+            <input type="text" id="name" required placeholder="Enter your full name" class="mt-1 w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none bg-white" />
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="phone" class="block text-sm font-medium text-slate-700">Phone Number</label>
+              <input type="tel" id="phone" required placeholder="+91 98765 43210" class="mt-1 w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none bg-white" />
+            </div>
+            <div>
+              <label for="program" class="block text-sm font-medium text-slate-700">Interested Program</label>
+              <select id="program" class="mt-1 w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none bg-white">
+                <option>Communication Skills Mastery</option>
+                <option>Leadership & Team Management</option>
+                <option>Public Speaking & Presentation</option>
+                <option>Interview & Resume Bootcamp</option>
+                <option>Corporate Etiquette & Branding</option>
+                <option>Personality & Confidence Lab</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-slate-700">Message (Optional)</label>
+            <textarea id="message" rows="3" placeholder="Tell us your preferred batch timing or career goal..." class="mt-1 w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none bg-white"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white font-semibold transition">
+            Submit Inquiry
+          </button>
+          <p id="form-status" class="hidden text-sm font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg p-3"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+      <p class="font-bold text-white tracking-tight">UPSKILL <span class="text-indigo-400">ACADEMY</span></p>
+      <p>Nana Mava Road, Rajkot, Gujarat</p>
+      <p>&copy; 2026 Upskill Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Program category filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.program-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-indigo-600', 'text-white');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+        });
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+        btn.classList.add('bg-indigo-600', 'text-white');
+
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        content.classList.toggle('hidden');
+        icon.textContent = content.classList.contains('hidden') ? '+' : '−';
+      });
+    });
+
+    // Inquiry form submission feedback
+    const form = document.getElementById('inquiry-form');
+    const statusMsg = document.getElementById('form-status');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const program = document.getElementById('program').value;
+      statusMsg.textContent = `Thank you, ${name}! Your inquiry for "${program}" has been recorded. Our Rajkot counseling team will contact you shortly.`;
+      statusMsg.classList.remove('hidden');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
